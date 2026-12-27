@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docker Trust Visualizer — Pre-Deploy Container Auditor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="badge">TEAM-9 // DOCKER TRUST AUDITOR COALITION</div>
+      <h1>Pre-Deploy Docker Trust Visualizer</h1>
+      <p class="subtitle">
+        Zero-signup, 100% client-side <code>Dockerfile</code> &amp; <code>docker-compose.yml</code> security &amp; anti-slop auditor.
+      </p>
+    </header>
+
+    <section class="card">
+      <div class="bar">
+        <div class="presets">
+          <button id="btn-slop" class="btn btn-warn">Load Slop Container</button>
+          <button id="btn-clean" class="btn btn-primary">Load Hardened Distroless</button>
+        </div>
+        <div id="score-pill" class="score-pill tabular">TRUST SCORE: 100/100</div>
+      </div>
+      <textarea id="manifest-input" rows="10" spellcheck="false" placeholder="Paste Dockerfile or docker-compose.yml..."></textarea>
+      <div class="actions">
+        <button id="btn-audit" class="btn btn-primary">Run Pre-Deploy Audit</button>
+      </div>
+      <div id="findings-list" class="findings"></div>
+    </section>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
