@@ -1,0 +1,18 @@
+{
+  "name": "docker-trust-ui",
+  "version": "0.1.0",
+  "description": "Pre-Deploy Docker Trust & AI-Slop Visualizer: Static container security linter and web UI for flagging unpinned tags, root users, shell pipes, and hardcoded secrets.",
+  "type": "module",
+  "main": "./linter.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "docker",
+    "security",
+    "linter",
+    "trust",
+    "anti-slop"
+  ],
+  "license": "MIT"
+}
